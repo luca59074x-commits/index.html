@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Formulário</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            background-color: #f4f4f9;
+        }
+        iframe {
+            width: 100%;
+            max-width: 700px; /* Largura máxima no computador */
+            height: 800px;    /* Altura do formulário */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeO37PwXjSn92z_EmEd3m1cA_TP4vDIcaEemQKePgQyckBNYA/viewform?embedded=true" width="640" height="2067" frameborder="0" marginheight="0" marginwidth="0">Carregando…</iframe>
+    <iframe src="https://google.com">Carregando…</iframe>
+
+</body>
+</html>
